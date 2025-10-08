@@ -1,6 +1,6 @@
 # my_app
 
-A new Flutter project.
+This Project was made in Visual Studio Code not Android Studio.
 
 ## Getting Started
 
